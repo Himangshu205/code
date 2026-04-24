@@ -128,3 +128,40 @@ index.jsp
 
 </body>
 </html>
+
+
+
+Terminal installation
+sudo apt update
+
+sudo apt install openjdk-17-jdk -y
+
+wget https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.18/bin/apache-tomcat-10.1.18.tar.gz
+
+tar -xvf apache-tomcat-10.1.18.tar.gz
+
+cd apache-tomcat-10.1.18
+
+
+
+
+
+
+
+jsp-shopping-cart/
+│
+├── pom.xml                    //////////here src----main -----webapp----web-inf
+│
+├── src/                       
+│   └── main/
+│       ├── java/
+│       │   └── com/example/
+│       │       └── CartServlet.java   
+│       │
+│       └── webapp/
+│           ├── cart.jsp              
+│           ├── index.jsp (optional)  
+│           │
+│           └── WEB-INF/
+│               └── web.xml           
+
